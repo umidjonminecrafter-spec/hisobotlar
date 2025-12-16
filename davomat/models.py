@@ -2,6 +2,8 @@ from django.db import models
 from django.utils import timezone
 
 
+
+
 class Guruh(models.Model):
 
     nomi = models.CharField(max_length=100)

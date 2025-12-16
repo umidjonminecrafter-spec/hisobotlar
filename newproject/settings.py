@@ -39,8 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'konversiya',
     'davomat',
-#     framewprk
     'rest_framework',
+    'leads',
 
 ]
 

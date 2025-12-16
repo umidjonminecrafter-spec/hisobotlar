@@ -23,6 +23,7 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path('konversiya/', include('konversiya.urls')),
     path('davomat/', include('davomat.urls')),
+    path('leads/', include('leads.urls')),
 ]
 if settings.DEBUG:
     urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
